@@ -1,27 +1,31 @@
-# `salociNbruhdev` ⌁
+# Nicolas | salociNbruhdev
 
-**Nicolas** · desenvolvimento, automação e tecnologia Xbox
+**Desenvolvimento independente · Automação · Xbox 360 · Self-hosting**
 
-Gosto de construir ferramentas que unem software, comunidades e infraestrutura própria. Por aqui você encontra projetos para Xbox 360, experiências com Linux e automações em desenvolvimento.
+Construo ferramentas para consoles clássicos, automações e aplicativos que resolvem problemas reais. Gosto de Linux, infraestrutura própria e projetos que podem ser usados, testados e melhorados pela comunidade.
 
-```text
-> áreas de interesse
-  desenvolvimento  /  automação  /  homelab  /  Xbox 360
-```
+## Projetos públicos
 
-## Projetos em destaque
+| Projeto | Descrição | Estado |
+| --- | --- | --- |
+| [Set360x](https://github.com/salociNbruhdev/Set360x) | Gerenciamento de arquivos, conversão ISO e FTP para Xbox 360 em Android e desktop. | Beta / desenvolvimento |
+| [Decupa](https://github.com/salociNbruhdev/decupa) | Aplicativo Android para decupagem de vídeo, marcações de timeline e lista de cortes. | APK de teste |
+| [n8n Engineering Skills Suite](https://github.com/salociNbruhdev/n8n-engineering-skills-suite) | Skills para engenharia e manutenção de automações. | Pacote disponível |
+| [Metricool Skills Suite](https://github.com/salociNbruhdev/metricool-skills-suite) | Skills para fluxos de trabalho de conteúdo e análise. | Pacote disponível |
+| [Links](https://github.com/salociNbruhdev/Links) | Páginas de links e conteúdo. | Disponível |
 
-- [**Set360x**](https://github.com/salociNbruhdev/Set360x) — ferramentas para gerenciamento e transferência de conteúdo Xbox 360, com desenvolvimento para Android e desktop.
-- [**n8n Engineering Skills Suite**](https://github.com/salociNbruhdev/n8n-engineering-skills-suite) — pacote de skills para engenharia de automações n8n.
-- [**Metricool Skills Suite**](https://github.com/salociNbruhdev/metricool-skills-suite) — pacote de skills para fluxos relacionados ao Metricool.
-- [**Links**](https://github.com/salociNbruhdev/Links) — páginas de links e conteúdo.
+## Tecnologias e interesses
 
-## O que estou explorando
+`Python` · `Java` · `JavaScript` · `Android` · `Linux` · `Docker` · `n8n` · `SQLite` · `MCP`
 
-`Linux` · `Docker` · `Python` · `Bash` · `n8n` · `Android` · `IA`
+- Preservação e ferramentas para consoles clássicos.
+- Automações self-hosted e integração com agentes de IA.
+- Aplicativos e ferramentas para produção de conteúdo.
 
-Desenvolvimento de bots, sistemas self-hosted e ferramentas para agentes de IA fazem parte dos projetos e estudos em andamento.
+## Princípios
+
+Documentar, testar, manter os dados sob controle e preferir soluções simples que funcionam.
 
 ---
 
-<sub>Construindo, testando e aprendendo — um projeto de cada vez.</sub>
+<sub>Projetos independentes, sem afiliação com os fabricantes de consoles.</sub>
